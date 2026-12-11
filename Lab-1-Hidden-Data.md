@@ -3,7 +3,7 @@
 ## 📌 Lab Details
 - **Platform:** PortSwigger Web Security Academy
 - **Difficulty:** Apprentice
-- **Date:** 27-Nov-2026 (yahan aaj ki date likhein)
+- **Date:** 27-Nov-2026 
 - **Vulnerability Type:** SQL Injection (In-band / Error-based)
 
 ## 🎯 Objective
